@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Rock Paper Scissors</title>
+    <link href="./style.css" type="text/css" rel="stylesheet" />
+</head>
+
+<body>
+    <main>
+        <h1>Rock Paper Scissors</h1>
+        <h2 id="user1">User1: <span id="user1-name">Any</span> | Score: <span id="user1-scope">0</span></h2>
+        <h2 id="user2" hidden>User2: <span id="user2-name">Any</span> | Score: <span id="user2-scope">0</span></h2>
+        <h3>Draws: <span id="scope-draw">0</span></h3>
+
+        <button id="play">Play</button>
+
+        <div id="choice-block" hidden>
+            <label>Enter your name:
+                <input id="rename" type="text" minlength="3" maxlength="10" />
+            </label>
+            <div>
+                <button id="computer">Play with Computer</button>
+                <button id="human">Play with Human</button>
+            </div>
+        </div>
+
+        <!-- Кнопки для игры -->
+        <div id="board-game-btns__user1" hidden>
+            <h3>User1 Choice:</h3>
+            <button id="user1_rock">Rock</button>
+            <button id="user1_paper">Paper</button>
+            <button id="user1_scissors">Scissors</button>
+        </div>
+
+        <div id="board-game-btns__user2" hidden>
+            <h3>User2 Choice:</h3>
+            <button id="user2_rock">Rock</button>
+            <button id="user2_paper">Paper</button>
+            <button id="user2_scissors">Scissors</button>
+        </div>
+
+        <div id="result"></div>
+    </main>
+    <script type="module" src="./script.js?v=4.0.2"></script>
+</body>
+
+</html>
